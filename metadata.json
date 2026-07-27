@@ -1,0 +1,6 @@
+{
+  "name": "SurgiPrep AI",
+  "description": "An AI-powered surgery learning platform for medical students featuring AI Surgery Tutor, comprehensive surgery topics, AI Quiz Generator, AI Flashcards, and interactive clinical case studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
